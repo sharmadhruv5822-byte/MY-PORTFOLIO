@@ -136,13 +136,6 @@ transform:scale(1.05);
 .project-link{
 display:inline-block;
 margin-top:15px;
-color:#00adb5;
-font-weight:bold;
-text-decoration:none;
-}
-
-.project-link:hover{
-text-decoration:underline;
 }
 
 .icons{
