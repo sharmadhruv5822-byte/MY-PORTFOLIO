@@ -133,6 +133,11 @@ transition:.3s;
 transform:scale(1.05);
 }
 
+.project-link{
+display:inline-block;
+margin-top:15px;
+}
+
 .icons{
 margin-top:20px;
 }
